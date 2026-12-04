@@ -1,0 +1,24 @@
+---
+youtubeVideoId: "vBDkQekWdbQ"
+youtubeUrl: "https://www.youtube.com/watch?v=vBDkQekWdbQ"
+originalTitle: "Why Is Hazrat Ustad Sahib Not Afraid of Opposition? | Mufti Abdul Raheem"
+urduTitle: "حضرت استاد صاحب مخالفت سے کیوں نہیں گھبراتے؟"
+englishTitle: "Why Is Hazrat Ustad Sahib Not Afraid of Opposition?"
+slug: "why-is-hazrat-ustad-sahib-not-afraid-of-opposition"
+publicationDate: "2026-12-03"
+thumbnailUrl: "https://i.ytimg.com/vi/vBDkQekWdbQ/hqdefault.jpg"
+shortUrduSummary: "اس ویڈیو میں مفتی عبدالرحیم صاحب نے اس سوال کا جواب دیا ہے کہ مخالفت اور مشکلات کے باوجود حق پر ثابت قدمی کیسے رکھی جاتی ہے اور انسان اپنے مقاصد کو کیسے حاصل کرتا ہے۔ آپ نے واضح کیا کہ مشکلات اور چیلنجز انسان کی تربیت اور بلندی کا ذریعہ بنتے ہیں اور اللہ تعالیٰ کی توکل اور قربت سے ہر قسم کے خوف کو ختم کیا جا سکتا ہے۔"
+detailedUrduSummary: "مفتی عبدالرحیم صاحب نے اس بیان میں نوجوانوں کے سوالات کے جوابات دیتے ہوئے بتایا کہ انسان کے اندر فکری اور بہادری کی صفت کیسے پیدا ہوتی ہے۔ آپ نے فرمایا کہ فکر پیدا کرنے کے لیے اہل فکر کی صحبت اختیار کرنا اور بہادری کے لیے بہادر لوگوں کے ساتھ بیٹھنا ضروری ہے۔ انسان جس ماحول میں رہتا ہے اس کا اثر اس پر لازمی ہوتا ہے۔ جب کوئی شخص حق کی راہ پر چلتا ہے اور مشکلات کا سامنا کرتا ہے تو اللہ تعالیٰ کی طرف سے اسے توفیق ملتی ہے۔ جو لوگ مخالفت کرتے ہیں، اکثر وہ لاعلمی یا جذباتی کیفیت کی وجہ سے ایسا کرتے ہیں، اس لیے ان کے ساتھ شفقت اور سمجھانے کا رویہ اپنانا چاہیے۔ مفتی صاحب نے واضح کیا کہ ہر بڑے کام اور مشن میں رکاوٹیں اور چیلنجز لازمی آتے ہیں اور جتنا مشکل امتحان ہوتا ہے اتنی ہی بڑی کامیابی اور درجے ملتے ہیں۔ انہوں نے ایک مثال دی کہ تجارت میں جو شخص خطرہ مول لیتا ہے وہی ترقی کرتا ہے، اور جو بزدلی اختیار کرتا ہے وہ محروم رہتا ہے۔ آخر میں آپ نے فرمایا کہ مسلمانوں کی زندگی چیلنجز سے بھری ہوئی ہے لیکن اصل سکون اور راحت جنت میں ملے گی اور دنیا کی ہر آزمائش اللہ کی حکمت کے تحت ہوتی ہے۔"
+englishSummary: "In this lecture, Mufti Abdul Raheem discusses how to remain steadfast in the face of opposition and challenges. He explains that difficulties and hardships are essential for personal growth and spiritual elevation, and that true courage comes from keeping company with steadfast people and relying solely on Allah."
+keyPointsUrdu: ["فکر اور بہادری پیدا کرنے کے لیے اہل فکر اور بہادر لوگوں کی صحبت اختیار کرنی چاہیے۔","انسان جس ماحول میں رہتا ہے اس کا اثر اس کی شخصیت پر گہرا ہوتا ہے۔","حق کی راہ پر چلنے والوں کو مخالفت اور تنقید کا سامنا کرنا پڑتا ہے لیکن اس سے گھبرانا نہیں چاہیے۔","مخالفت کرنے والے اکثر لاعلمی یا جذباتی کیفیت کی وجہ سے ایسا کرتے ہیں، ان کے ساتھ نرمی کا رویہ رکھنا چاہیے۔","بڑے کاموں اور مشنز میں مشکلات اور چیلنجز کا آنا سنتِ الٰہی ہے۔","مشکل جتنا بڑا ہوتا ہے، امتحان اتنا ہی سخت ہوتا ہے اور اس پر درجے بھی اتنے ہی بلند ملتے ہیں۔","جو شخص خطرہ مول لیتا ہے اور محنت کرتا ہے، وہی زندگی میں ترقی کرتا ہے۔","مسلمانوں کی زندگی چیلنجز سے بھری ہوتی ہے اور اصل راحت آخرت میں ہی نصیب ہوگی۔"]
+keyPointsEnglish: ["To develop deep thought and courage, one must keep company with knowledgeable and brave people.","The environment a person lives in has a profound impact on their character.","Those who walk on the path of truth often face opposition and criticism, but they should not be afraid.","Opponents often act out of ignorance or emotional impulses, and one should respond with patience and guidance.","Challenges and obstacles are a natural part of any noble mission or great endeavor.","The greater the hardship and test, the higher the status and reward achieved.","A person who takes risks and faces difficulties achieves true progress in life.","A believer's life is filled with challenges, and ultimate peace is found in the Hereafter."]
+topicsUrdu: ["استقامت اور توکل","مشکلات اور چیلنجز","اصلاحِ معاشرہ"]
+topicsEnglish: ["Steadfastness and Trust in Allah","Hardships and Challenges","Societal Reform"]
+keywords: ["Mufti Abdul Raheem","Opposition","Steadfastness","Challenges","Courage","Islamic Lecture","Success"]
+speaker: "Mufti Abdul Raheem"
+generatedAt: "2026-12-04T06:51:31.137Z"
+aiAssisted: true
+draft: false
+---
+
+مفتی عبدالرحیم صاحب نے اس بیان میں نوجوانوں کے سوالات کے جوابات دیتے ہوئے بتایا کہ انسان کے اندر فکری اور بہادری کی صفت کیسے پیدا ہوتی ہے۔ آپ نے فرمایا کہ فکر پیدا کرنے کے لیے اہل فکر کی صحبت اختیار کرنا اور بہادری کے لیے بہادر لوگوں کے ساتھ بیٹھنا ضروری ہے۔ انسان جس ماحول میں رہتا ہے اس کا اثر اس پر لازمی ہوتا ہے۔ جب کوئی شخص حق کی راہ پر چلتا ہے اور مشکلات کا سامنا کرتا ہے تو اللہ تعالیٰ کی طرف سے اسے توفیق ملتی ہے۔ جو لوگ مخالفت کرتے ہیں، اکثر وہ لاعلمی یا جذباتی کیفیت کی وجہ سے ایسا کرتے ہیں، اس لیے ان کے ساتھ شفقت اور سمجھانے کا رویہ اپنانا چاہیے۔ مفتی صاحب نے واضح کیا کہ ہر بڑے کام اور مشن میں رکاوٹیں اور چیلنجز لازمی آتے ہیں اور جتنا مشکل امتحان ہوتا ہے اتنی ہی بڑی کامیابی اور درجے ملتے ہیں۔ انہوں نے ایک مثال دی کہ تجارت میں جو شخص خطرہ مول لیتا ہے وہی ترقی کرتا ہے، اور جو بزدلی اختیار کرتا ہے وہ محروم رہتا ہے۔ آخر میں آپ نے فرمایا کہ مسلمانوں کی زندگی چیلنجز سے بھری ہوئی ہے لیکن اصل سکون اور راحت جنت میں ملے گی اور دنیا کی ہر آزمائش اللہ کی حکمت کے تحت ہوتی ہے۔
