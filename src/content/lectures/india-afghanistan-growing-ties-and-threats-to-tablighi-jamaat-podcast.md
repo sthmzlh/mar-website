@@ -1,0 +1,24 @@
+---
+youtubeVideoId: "VCyW4QqmK5A"
+youtubeUrl: "https://www.youtube.com/watch?v=VCyW4QqmK5A"
+originalTitle: "India-Afghanistan Growing Ties & Threats to Tablighi Jamaat | Podcast"
+urduTitle: "بھارت، افغانستان کے بڑھتے تعلقات اور تبلیغی جماعت کے خطرات | پوڈکاسٹ"
+englishTitle: "India-Afghanistan Growing Ties & Threats to Tablighi Jamaat | Podcast"
+slug: "india-afghanistan-growing-ties-and-threats-to-tablighi-jamaat-podcast"
+publicationDate: "2026-12-16"
+thumbnailUrl: "https://i.ytimg.com/vi/VCyW4QqmK5A/hqdefault.jpg"
+shortUrduSummary: "اس ویڈیو میں مفتی عبدالرحیم صاحب نے افغانستان اور بھارت کے بڑھتے ہوئے تعلقات، اس کے پاکستان پر اثرات، اور تبلیغی جماعت کو لاحق خدشات پر تفصیلی گفتگو کی ہے۔ گفتگو میں اس بات پر زور دیا گیا ہے کہ کس طرح بعض بیرونی قوتیں اور انٹیلی جنس نیٹ ورکس خطے میں اثر رسوخ بڑھا رہے ہیں اور پاکستان کے لیے سکیورٹی چیلنجز پیدا کر رہے ہیں۔"
+detailedUrduSummary: "اس پوڈکاسٹ میں مفتی عبدالرحیم صاحب نے افغانستان کی موجودہ صورتحال اور بھارت کے ساتھ اس کے بڑھتے ہوئے تعلقات کا احاطہ کیا ہے۔ گفتگو کا آغاز اس خدشے سے ہوتا ہے کہ افغانستان کے اندر را (RAW) جیسے خفیہ اداروں کی موجودگی اور سرگرمیاں پاکستان کے لیے ایک بڑا خطرہ بن چکی ہیں۔ مفتی صاحب نے واضح کیا کہ کیسے بعض تنظیمیں اور عناصر افغانستان میں بیٹھ کر پاکستان مخالف ایجنڈے پر کام کر رہے ہیں اور پاکستان کو کمزور کرنے کی کوششوں میں مصروف ہیں۔ اس کے علاوہ، تبلیغی جماعت کو درپیش خطرات، اس تقسیم اور پروپیگنڈے پر بھی بات کی گئی جو مختلف انتہا پسند عناصر کی طرف سے پھیلایا جا رہا ہے۔ گفتگو میں اس بات پر بھی روشنی ڈالی گئی ہے کہ کس طرح بیرونی فنڈنگ اور این جی اوز کے ذریعے افغان معاشرے کو متاثر کیا جا رہا ہے اور پاکستان کے خلاف جذبات ابھارے جا رہے ہیں۔ مفتی صاحب نے اس بات پر زور دیا کہ ہمیں تاریخ سے سبق سیکھنا چاہیے اور اپنی سرحدوں کی حفاظت، ملکی سلامتی اور دفاعی صلاحیتوں کو مزید مضبوط کرنا انتہائی ضروری ہے۔"
+englishSummary: "In this podcast, Mufti Abdul Raheem discusses the growing ties between India and Afghanistan, the implications for Pakistan's security, and the emerging threats concerning Tablighi Jamaat. He highlights foreign intelligence activities in the region, the manipulation of regional dynamics, and the importance of border management and national security."
+keyPointsUrdu: ["افغانستان میں بھارتی خفیہ اداروں کی سرگرمیوں اور پاکستان کے لیے بڑھتے ہوئے سکیورٹی خطرات پر گفتگو۔","تبلیغی جماعت اور دیگر مذہبی جماعتوں کے حوالے سے پھیلائے جانے والے خدشات اور ان کے پس منظر کا جائزہ۔","بعض عناصر کی طرف سے سوشل میڈیا اور فنڈنگ کے ذریعے پاکستان کے خلاف پروپیگنڈا کرنے کی کوششیں۔","بارڈر مینجمنٹ، سرحدوں کی حفاظت، اور ملکی دفاع کو مضبوط بنانے کی اشد ضرورت۔","تاریخی تناظر میں افغان حکومت اور عوام کے ساتھ پاکستان کے تعلقات اور ماضی کے واقعات کی اہمیت۔","خطے میں بیرونی ممالک اور این جی اوز کے کردار اور ان کے اثرات پر مفصل تبصرہ۔","پاکستان کی سلامتی، معیشت اور استحکام کو برقرار رکھنے کے لیے حکومتی اور عوامی سطح پر اتحاد کی ضرورت۔"]
+keyPointsEnglish: ["Discussion on Indian intelligence activities in Afghanistan and growing security threats to Pakistan.","Analysis of concerns and propaganda surrounding Tablighi Jamaat and other religious groups.","Efforts by certain elements to spread anti-Pakistan propaganda through social media and foreign funding.","The critical need for effective border management and strengthening national defense.","Historical context of Afghanistan-Pakistan relations and past events.","Detailed commentary on the role of foreign countries and NGOs in the region.","The importance of unity at governmental and public levels to maintain Pakistan's security and stability."]
+topicsUrdu: ["افغانستان اور بھارت کے تعلقات","تبلیغی جماعت اور سکیورٹی خدشات","بارڈر مینجمنٹ اور دفاعی امور","علاقائی سیاست اور پروپیگنڈا"]
+topicsEnglish: ["India-Afghanistan Relations","Tablighi Jamaat & Security Concerns","Border Management & Defense","Regional Politics & Propaganda"]
+keywords: ["Mufti Abdul Raheem","Tablighi Jamaat","Afghanistan India Relations","Pakistan Security","Border Management","Regional Politics","Podcast"]
+speaker: "Mufti Abdul Raheem"
+generatedAt: "2026-12-16T18:59:47.594Z"
+aiAssisted: true
+draft: false
+---
+
+اس پوڈکاسٹ میں مفتی عبدالرحیم صاحب نے افغانستان کی موجودہ صورتحال اور بھارت کے ساتھ اس کے بڑھتے ہوئے تعلقات کا احاطہ کیا ہے۔ گفتگو کا آغاز اس خدشے سے ہوتا ہے کہ افغانستان کے اندر را (RAW) جیسے خفیہ اداروں کی موجودگی اور سرگرمیاں پاکستان کے لیے ایک بڑا خطرہ بن چکی ہیں۔ مفتی صاحب نے واضح کیا کہ کیسے بعض تنظیمیں اور عناصر افغانستان میں بیٹھ کر پاکستان مخالف ایجنڈے پر کام کر رہے ہیں اور پاکستان کو کمزور کرنے کی کوششوں میں مصروف ہیں۔ اس کے علاوہ، تبلیغی جماعت کو درپیش خطرات، اس تقسیم اور پروپیگنڈے پر بھی بات کی گئی جو مختلف انتہا پسند عناصر کی طرف سے پھیلایا جا رہا ہے۔ گفتگو میں اس بات پر بھی روشنی ڈالی گئی ہے کہ کس طرح بیرونی فنڈنگ اور این جی اوز کے ذریعے افغان معاشرے کو متاثر کیا جا رہا ہے اور پاکستان کے خلاف جذبات ابھارے جا رہے ہیں۔ مفتی صاحب نے اس بات پر زور دیا کہ ہمیں تاریخ سے سبق سیکھنا چاہیے اور اپنی سرحدوں کی حفاظت، ملکی سلامتی اور دفاعی صلاحیتوں کو مزید مضبوط کرنا انتہائی ضروری ہے۔
