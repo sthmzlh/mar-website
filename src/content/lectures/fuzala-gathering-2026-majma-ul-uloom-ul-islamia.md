@@ -1,0 +1,24 @@
+---
+youtubeVideoId: "SbU_jWxjL5s"
+youtubeUrl: "https://www.youtube.com/watch?v=SbU_jWxjL5s"
+originalTitle: "Fuzala Gathering 2026 | An Important Message for the Madaris of Majma-ul-Uloom-ul-Islamia"
+urduTitle: "فضلاء اجتماع 2026ء - مجمع العلوم الاسلامیہ کے مدارس کے لیے اہم پیغام"
+englishTitle: "Fuzala Gathering 2026 - An Important Message for the Madaris of Majma-ul-Uloom-ul-Islamia"
+slug: "fuzala-gathering-2026-majma-ul-uloom-ul-islamia"
+publicationDate: "2026-12-16"
+thumbnailUrl: "https://i.ytimg.com/vi/SbU_jWxjL5s/hqdefault.jpg"
+shortUrduSummary: "مفتی عبد الرحيم اس ویڈیو میں مجمع العلوم الاسلامیہ سے وابستہ مدارس کے تمام مہتمم حضرات، ناظمین، مسؤلین اور فضلاء کو آنے والے سالانہ اجتماع 2026ء میں شرکت کی دعوت دے رہے ہیں۔ اس اجتماع میں تین دن کے طویل مشاورتی سیشنز ہوں گے جن میں مدارس کے تعلیمی نظام، انتظامی مسائل، اکاؤنٹس، طلباء کی تربیت، اور جدید تقاضوں جیسے کہ سولر سسٹم اور ووکیشنل سینٹرز پر تفصیلی بات چیت ہوگی۔"
+detailedUrduSummary: "مفتی عبد الرحيم اس خطاب میں مجمع العلوم الاسلامیہ کے تحت آنے والے تمام مدارس کے مہتمم حضرات، ناظمین، اور مختلف علاقوں کے مسؤلین کو خصوصی دعوت دیتے ہیں کہ وہ اس سال کے اجتماع میں بھرپور شرکت کریں۔ اس بار اجتماع کا دورانیہ تین دن رکھا گیا ہے تاکہ روزانہ کی بنیاد پر تفصیلی نشستیں ہو سکیں اور تمام اہم امور پر مشاورت کی جا سکے۔ پچھلے چار سالوں میں مجمع العلوم الاسلامیہ کے تحت نظامِ تعلیم، تربیتی امور، اور قانونی و انتظامی معاملات میں بہتری لائی گئی ہے، اور اس اجتماع کا مقصد ان تمام معاملات پر مزید بہتری لانے کے لیے تجاویز حاصل کرنا ہے۔ مدارس کے مالیاتی نظام، طلباء کی اسکولنگ، حفظِ قرآن کے شعبے کی بہتری، اور حفظ کے ساتھ اسکول کی تعلیم کو مربوط کرنے جیسے اہم موضوعات پر بھی بات کی جائے گی۔ اس کے علاوہ مدارس میں سولر سسٹمز، صاف پانی کے فلٹرز، اور کلینک جیسے بنیادی سہولیات کی فراہمی پر بھی غور کیا جائے گا تاکہ مدارس کا نظام مزید مضبوط اور خود کفیل ہو سکے۔"
+englishSummary: "Mufti Abdul Raheem invites all administrators, managers, and officials associated with the madaris of Majma-ul-Uloom-ul-Islamia to the upcoming 2026 Fuzala Gathering. The three-day event will feature comprehensive consultation sessions covering educational systems, administrative challenges, accounts, student training, financial improvements, and the integration of basic facilities like solar systems and vocational training centers in madaris."
+keyPointsUrdu: ["مجمع العلوم الاسلامیہ کے مدارس کے مہتمم اور ناظمین کو 2026 کے اجتماع کی خصوصی دعوت۔","اس سال اجتماع کا دورانیہ تین دن رکھا گیا ہے تاکہ تفصیلی مشاورت ہو سکے۔","مدارس کے نظامِ تعلیم، رجسٹریشن، اکاؤنٹس اور انتظامی مسائل پر بات چیت۔","مدارس کے طلباء کی تربیت اور تعلیمی معیار کو بہتر بنانے کے اقدامات۔","تحفظِ قرآن کے شعبے اور حفظ کے ساتھ اسکولنگ کے نظام پر غور۔","مدارس میں بجلی کے اخراجات کم کرنے کے لیے سولر سسٹم کے نفاذ کا منصوبہ۔","مدارس کے مالیاتی نظام اور فنڈنگ کے طریقوں کو بہتر بنانا۔","طلباء کے لیے پینے کا صاف پانی، کلینک اور ووکیشنل سینٹرز کا قیام۔"]
+keyPointsEnglish: ["Special invitation for the administrators and managers of Majma-ul-Uloom-ul-Islamia madaris to the 2026 gathering.","The gathering is extended to three days for detailed consultations and sessions.","Discussions on madrasah education systems, registration, accounts, and administrative issues.","Measures to improve student training and overall educational standards.","Focus on the Hifz-ul-Quran department and integrating schooling with Hifz.","Planning for solar systems to reduce electricity expenses in madaris.","Improving financial systems and fundraising methods for madaris.","Establishment of clean drinking water facilities, clinics, and vocational centers for students."]
+topicsUrdu: ["مدارس کا نظامِ تعلیم","انتظامی امور اور مشاورت","مالیاتی نظام اور بہتری","طلباء کی تربیت اور فلاح و بہبود"]
+topicsEnglish: ["Madrasah Education System","Administrative Affairs and Consultation","Financial Systems and Improvement","Student Training and Welfare"]
+keywords: ["Mufti Abdul Raheem","Majma-ul-Uloom-ul-Islamia","Fuzala Gathering 2026","Madaris","Islamic Education","Madrasah Management"]
+speaker: "Mufti Abdul Raheem"
+generatedAt: "2026-12-17T01:26:49.217Z"
+aiAssisted: true
+draft: false
+---
+
+مفتی عبد الرحيم اس خطاب میں مجمع العلوم الاسلامیہ کے تحت آنے والے تمام مدارس کے مہتمم حضرات، ناظمین، اور مختلف علاقوں کے مسؤلین کو خصوصی دعوت دیتے ہیں کہ وہ اس سال کے اجتماع میں بھرپور شرکت کریں۔ اس بار اجتماع کا دورانیہ تین دن رکھا گیا ہے تاکہ روزانہ کی بنیاد پر تفصیلی نشستیں ہو سکیں اور تمام اہم امور پر مشاورت کی جا سکے۔ پچھلے چار سالوں میں مجمع العلوم الاسلامیہ کے تحت نظامِ تعلیم، تربیتی امور، اور قانونی و انتظامی معاملات میں بہتری لائی گئی ہے، اور اس اجتماع کا مقصد ان تمام معاملات پر مزید بہتری لانے کے لیے تجاویز حاصل کرنا ہے۔ مدارس کے مالیاتی نظام، طلباء کی اسکولنگ، حفظِ قرآن کے شعبے کی بہتری، اور حفظ کے ساتھ اسکول کی تعلیم کو مربوط کرنے جیسے اہم موضوعات پر بھی بات کی جائے گی۔ اس کے علاوہ مدارس میں سولر سسٹمز، صاف پانی کے فلٹرز، اور کلینک جیسے بنیادی سہولیات کی فراہمی پر بھی غور کیا جائے گا تاکہ مدارس کا نظام مزید مضبوط اور خود کفیل ہو سکے۔
