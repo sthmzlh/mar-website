@@ -1,0 +1,24 @@
+---
+youtubeVideoId: "wGJvrodbPps"
+youtubeUrl: "https://www.youtube.com/watch?v=wGJvrodbPps"
+originalTitle: "Terrorism in the Name of Religion | Mufti Abdul Raheem"
+urduTitle: "مذہب کے نام پر دہشت گردی"
+englishTitle: "Terrorism in the Name of Religion"
+slug: "terrorism-in-the-name-of-religion"
+publicationDate: "2026-12-26"
+thumbnailUrl: "https://i.ytimg.com/vi/wGJvrodbPps/hqdefault.jpg"
+shortUrduSummary: "مفتی عبدالرحیم اس بیان میں مدارس، دینی تحریکوں اور پاکستان کو درپیش خطرات پر بات کرتے ہیں۔ وہ حالیہ واقعات کا ذکر کرتے ہوئے کہتے ہیں کہ مذہب کے نام پر تباہی پھیلائی جا رہی ہے اور مدارس کو نشانہ بنایا جا رہا ہے۔ انہوں نے اس بات پر زور دیا کہ ہمیں ملک اور دین کی سلامتی کے لیے متحد ہونا ہوگا اور باطل پروپیگنڈے کا مقابلہ کرنا ہوگا۔"
+detailedUrduSummary: "مفتی عبدالرحیم نے اپنے اس خطاب میں موجودہ ملکی حالات اور مدارس کو درپیش شدید خطرات پر روشنی ڈالی ہے۔ انہوں نے کہا کہ پاکستان کے حالات کا براہ راست تعلق مدارس کی سالمیت اور دفاع، نصابِ تعلیم، اور دینی تحریکوں جیسے ختمِ نبوت، اسلامائزیشن اور وفاق المدارس سے ہے۔ انہوں نے حالیہ دنوں میں ہونے والے بعض ناخوشگوار واقعات کا حوالہ دیتے ہوئے کہا کہ یہ سب مذہب کے نام پر کیا جا رہا ہے اور اس کی منصوبہ بندی مختلف مقامات پر کی گئی ہے۔ انہوں نے مزید کہا کہ افغان طالبان سے ہمارا گہرا دینی اور تاریخی تعلق رہا ہے لیکن اس کے باوجود پاکستان میں امن کو خراب کرنے کی سازشیں کی جا رہی ہیں۔ مفتی صاحب نے اس بات پر بھی شدید افسوس کا اظہار کیا کہ جنازوں اور معصوم شہریوں کو نشانہ بنایا جا رہا ہے جو نہ صرف انسانیت کے خلاف ہے بلکہ شریعت اور دین کے بھی منافی ہے۔ آخر میں انہوں نے علماء کرام پر زور دیا کہ وہ ملک اور دین کی حفاظت کے لیے آگے آئیں اور اس بحران سے نکلنے کے لیے مشترکہ لائحہ عمل تیار کریں۔"
+englishSummary: "Mufti Abdul Raheem discusses the threats facing Pakistan, religious seminaries, and Islamic movements. He highlights how destructive elements use religion to cause chaos, target innocent people, and undermine the country's economy and religious infrastructure. He emphasizes the need for scholars and citizens to unite and stand up for truth to protect the nation and its religious values."
+keyPointsUrdu: ["پاکستان کے حالات کا براہ راست تعلق مدارس کی سالمیت اور دفاع سے ہے۔","دینی تحریکیں جیسے ختمِ نبوت اور اسلامائزیشن شدید خطرات سے دوچار ہیں۔","مذہب کے نام پر ملک میں تباہی پھیلائی جا رہی ہے اور معصوم لوگوں کو نشانہ بنایا جا رہا ہے۔","جنازوں پر حملے اور اس نوعیت کے پرتشدد واقعات شریعت اور انسانیت دونوں کے خلاف ہیں۔","افغان طالبان اور پاکستان کا تاریخی اور ایمانی تعلق رہا ہے جسے نقصان پہنچانے کی کوشش کی جا رہی ہے۔","بیرونی اور اندرونی عناصر پاکستان کی معیشت اور نظامِ تعلیم کو تباہ کرنے میں مصروف ہیں۔","علماء کرام اور عوام کو اس نازک وقت میں حق پر ڈٹ جانا ہوگا اور کھل کر بات کرنی ہوگی۔","ملک اور دین کی حفاظت کے لیے تمام مکاتبِ فکر کو مل کر کردار ادا کرنا ہوگا۔"]
+keyPointsEnglish: ["The conditions in Pakistan are directly linked to the protection and integrity of religious seminaries.","Islamic movements and religious education systems face severe threats.","Destructive elements are causing chaos and targeting innocent people in the name of religion.","Attacks on funeral gatherings and violent acts violate both Shariah and humanity.","Efforts are being made to damage the historical and faith-based relations between Pakistan and Afghan leadership.","Internal and external elements are actively trying to destroy the country's economy and education system.","Scholars and citizens must speak up courageously and stand firmly for the truth.","All segments of society must unite to protect the country and its religious values."]
+topicsUrdu: ["دہشت گردی","مدارس کا تحفظ","دینی تحریکیں","ملکی حالات","اتحادِ امت"]
+topicsEnglish: ["Terrorism","Protection of Seminaries","Islamic Movements","National Situation","Unity of Ummah"]
+keywords: ["Mufti Abdul Raheem","Terrorism in Pakistan","Madaris","Islamic Movements","Khatm-e-Nabuwwat","Wafaq-ul-Madaris","Religious Scholars","Pak-Afghan Relations"]
+speaker: "Mufti Abdul Raheem"
+generatedAt: "2026-12-26T11:03:12.496Z"
+aiAssisted: true
+draft: false
+---
+
+مفتی عبدالرحیم نے اپنے اس خطاب میں موجودہ ملکی حالات اور مدارس کو درپیش شدید خطرات پر روشنی ڈالی ہے۔ انہوں نے کہا کہ پاکستان کے حالات کا براہ راست تعلق مدارس کی سالمیت اور دفاع، نصابِ تعلیم، اور دینی تحریکوں جیسے ختمِ نبوت، اسلامائزیشن اور وفاق المدارس سے ہے۔ انہوں نے حالیہ دنوں میں ہونے والے بعض ناخوشگوار واقعات کا حوالہ دیتے ہوئے کہا کہ یہ سب مذہب کے نام پر کیا جا رہا ہے اور اس کی منصوبہ بندی مختلف مقامات پر کی گئی ہے۔ انہوں نے مزید کہا کہ افغان طالبان سے ہمارا گہرا دینی اور تاریخی تعلق رہا ہے لیکن اس کے باوجود پاکستان میں امن کو خراب کرنے کی سازشیں کی جا رہی ہیں۔ مفتی صاحب نے اس بات پر بھی شدید افسوس کا اظہار کیا کہ جنازوں اور معصوم شہریوں کو نشانہ بنایا جا رہا ہے جو نہ صرف انسانیت کے خلاف ہے بلکہ شریعت اور دین کے بھی منافی ہے۔ آخر میں انہوں نے علماء کرام پر زور دیا کہ وہ ملک اور دین کی حفاظت کے لیے آگے آئیں اور اس بحران سے نکلنے کے لیے مشترکہ لائحہ عمل تیار کریں۔
